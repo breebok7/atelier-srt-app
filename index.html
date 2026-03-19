@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Atelier SRT</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Atelier SRT</h1>
+  <p>Inspection véhicule</p>
+</header>
+
+<main>
+  <form id="reportForm">
+    <h2>Informations véhicule</h2>
+    <input type="text" placeholder="Marque" required>
+    <input type="text" placeholder="Modèle" required>
+    <input type="text" placeholder="Année">
+    <input type="text" placeholder="KM">
+
+    <h2>Inspection</h2>
+    <label><input type="checkbox"> Freins OK</label>
+    <label><input type="checkbox"> Pneus OK</label>
+    <label><input type="checkbox"> Suspension OK</label>
+
+    <h2>Photos</h2>
+    <input type="file" multiple accept="image/*">
+
+    <h2>Notes</h2>
+    <textarea placeholder="Observations..."></textarea>
+
+    <button type="submit">Enregistrer</button>
+  </form>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
